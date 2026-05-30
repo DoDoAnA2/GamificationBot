@@ -1,0 +1,21 @@
+aiogram==3.13.1
+SQLAlchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+alembic==1.13.3
+redis[hiredis]==5.2.0
+pydantic==2.9.2
+pydantic-settings==2.6.1
+APScheduler==3.10.4
+fluentogram==1.1.7
+python-dotenv==1.0.1
+orjson==3.10.11
+structlog==24.4.0
+
+# dev
+pytest==8.3.3
+pytest-asyncio==0.24.0
+testcontainers[postgresql,redis]==4.8.2
+factory-boy==3.3.1
+ruff==0.7.4
+mypy==1.13.0
+coverage==7.6.7
